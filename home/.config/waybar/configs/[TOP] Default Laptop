@@ -33,7 +33,6 @@
 	"custom/separator#blank_3",
 	"custom/cava_mviz",
 	"custom/separator#dot-line",
-	"custom/kurd", 
 	"custom/hoursleft",
 	],
 
@@ -56,7 +55,9 @@
 	"custom/separator#dot-line",
 	"custom/swaync",
 	"tray",
-	"mpris", 
+	"mpris",
+	"custom/separator#dot-line",
+	"custom/cast",
 	"custom/separator#dot-line",
 	"bluetooth",
 	"custom/separator#dot-line", 

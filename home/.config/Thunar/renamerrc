@@ -3,8 +3,8 @@ LastActiveMode=THUNAR_RENAMER_MODE_BOTH
 LastActiveRenamer=ThunarSbrNumberRenamer
 
 [ThunarSbrNumberRenamer]
-TextMode=THUNAR_SBR_TEXT_MODE_NTO
-Text=.\ 
+TextMode=THUNAR_SBR_TEXT_MODE_NT
+Text=
 Mode=THUNAR_SBR_NUMBER_MODE_123
-Start=28
+Start=1
 

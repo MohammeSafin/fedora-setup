@@ -644,6 +644,7 @@ wf-recorder
 wget2-wget
 which
 whois
+wine-common
 wine-core
 wine-filesystem
 wireplumber

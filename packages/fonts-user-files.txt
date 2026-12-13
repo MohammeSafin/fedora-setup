@@ -580,7 +580,6 @@ NerdFonts/UbuntuNerdFont-Light.ttf
 NerdFonts/UbuntuNerdFont-MediumItalic.ttf
 NerdFonts/UbuntuNerdFont-Medium.ttf
 NerdFonts/UbuntuNerdFont-Regular.ttf
-NerdFonts/.uuid
 NerdFonts/VictorMonoNerdFont-BoldItalic.ttf
 NerdFonts/VictorMonoNerdFont-BoldOblique.ttf
 NerdFonts/VictorMonoNerdFont-Bold.ttf
@@ -602,4 +601,3 @@ NerdFonts/VictorMonoNerdFont-SemiBold.ttf
 NerdFonts/VictorMonoNerdFont-ThinItalic.ttf
 NerdFonts/VictorMonoNerdFont-ThinOblique.ttf
 NerdFonts/VictorMonoNerdFont-Thin.ttf
-.uuid

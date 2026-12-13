@@ -26,10 +26,20 @@
 },
 
 "custom/kurd": {
-    "format": "GIF: {state}",
+    "format": "GIF: {}",
     "interval": 10,
-    "exec": "pgrep -x mpv > /dev/null && echo '{\"state\": \"On\"}' || echo '{\"state\": \"Off\"}'",
-    "click-left": "~/.config/hypr/UserScripts/waybar_mpv_gif.sh"
+    "return-type": "json",
+    "exec": "pgrep -x mpv > /dev/null && echo '{\"text\": \"On\", \"class\": \"on\"}' || echo '{\"text\": \"Off\", \"class\": \"off\"}'",
+    "on-click": "~/.config/hypr/UserScripts/waybar_mpv_gif.sh"
+},
+
+"custom/cast": {
+	"format": "{}",
+	"interval": 3,
+	"return-type": "json",
+	"exec": "pgrep -x gnome-network-d > /dev/null && echo '{\"text\": \"󰄙\", \"class\": \"active\", \"tooltip\": \"Casting open — click to stop\"}' || echo '{\"text\": \"󰄘\", \"tooltip\": \"Cast screen to TV\"}'",
+	"on-click": "pkill -x gnome-network-d || gnome-network-displays",
+	"on-click-right": "$HOME/.config/hypr/UserScripts/Projection.sh",
 },
 
 

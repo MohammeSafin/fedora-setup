@@ -11,6 +11,7 @@ x-scheme-handler/about=google-chrome.desktop
 x-scheme-handler/unknown=google-chrome.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 application/pdf=com.google.Chrome.desktop
+video/mp4=mpv.desktop
 
 [Added Associations]
 application/yaml=nvim.desktop;
@@ -30,3 +31,4 @@ application/x-executable=org.contourterminal.Contour.desktop;
 audio/mpeg=org.gnome.Rhythmbox3.desktop;
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=org.gnome.Nautilus.desktop;
 application/pdf=org.gnome.Evince.desktop;com.google.Chrome.desktop;
+video/mp4=org.gnome.Totem.desktop;mpv.desktop;
